@@ -25,24 +25,24 @@ To use this skill in your Gemini CLI session, follow these steps:
 
 ### 1. Clone this repository
 First, clone this repository to a location of your choice on your computer.
-\`\`\`bash
+```
 git clone https://github.com/gretalerer3/custom-viz-builder.git
 cd custom-viz-builder
-\`\`\`
+```
 
 ### 2. Link the skill to Gemini CLI
 Instead of installing a static copy, **linking** is the preferred method. This ensures that any improvements or updates to the skill are instantly available in your CLI without needing to re-install.
 
 Run the following command from inside the repository folder:
-\`\`\`bash
+```
 gemini skills link .
-\`\`\`
+```
 
 ### 3. Verify the installation
 Start a Gemini CLI session and check if the skill is active:
-\`\`\`bash
+```
 /skills list
-\`\`\`
+```
 You should see \`looker-viz-builder\` in the list of available skills.
 
 ### 4. Use the skill
